@@ -28,7 +28,13 @@ function htmlQ(q){
 
 function createIndex(indexes){
   const html = `
-    <link rel="stylesheet" href="./styles.css">
+  <!DOCTYPE html>
+    <html lang="is">
+    <head>
+      <meta charset="UTF-8"> 
+      <title>Quiz App</title>
+      <link rel="stylesheet" href="./styles.css">
+    </head>
     <section class="links">
       <a href="./sub/${indexes[1]}.html">${indexes[1]}</a>
       <h3>
@@ -145,7 +151,13 @@ async function main() {
     const questionsHtml = catquestions.map(htmlQ).join('\n')
 
     const output = `
+    <!DOCTYPE html>
+    <html lang="is">
+    <head>
+      <meta charset="UTF-8"> 
+      <title>Quiz App</title>
       <link rel="stylesheet" href="../styles.css">
+    </head>
       <section>
       <h3>score</h3>
       <p class="score">0</p>
